@@ -1,4 +1,4 @@
-# LinuxPraktika
+# LinuxPraktika5-6
 Загрузка заголовков ядра:
 "sudo apt install build-essential linux-headers-$(uname -r)"
 
